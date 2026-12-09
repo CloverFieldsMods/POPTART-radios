@@ -1,0 +1,37 @@
+appId: com.popstudio.radio
+productName: POP Studio
+copyright: Copyright © 2026 POP Studio
+directories:
+  buildResources: build
+  output: release
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+  - "!node_modules/**/*"
+  - "!**/*.map"
+extraResources:
+  - from: build/icon.ico
+    to: build/icon.ico
+  - from: build/icon.png
+    to: build/icon.png
+asar: true
+compression: normal
+npmRebuild: false
+win:
+  icon: build/icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+    - target: nsis
+      arch:
+        - x64
+portable:
+  artifactName: POP-Studio-${version}-Portable.exe
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  artifactName: POP-Studio-${version}-Setup.exe
+  shortcutName: POP Studio

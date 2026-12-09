@@ -1,0 +1,6 @@
+{
+  "name": "POP Studio",
+  "description": "An interactive radio show hosted by two AI co-hosts that turns any song list or local audio files into a live broadcast.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
